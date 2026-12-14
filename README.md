@@ -118,19 +118,44 @@ I'm Sabbana Sasi Kumar, a Python and Full Stack Developer interested in building
 
 ## 🚀 Featured Projects
 
-### 1. Healthcare Chatbot System Using NLP
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-- Developed a web interface for health-related queries.
-- Used Python and NLP-based intent recognition.
-- Included SQL-backed query-history storage.
+### 🌊 INCOIS Ocean Service Management System
 
-### 2. Ocean Information Services System
+A web-based platform for managing ocean service information, documents and SOP versions.
 
-- Contributed to a platform for managing oceanographic information.
-- Worked with REST APIs and MySQL.
-- Focused on organizing and retrieving application data.
+**Tech Stack:** Node.js, Express.js, JavaScript, MySQL
 
-🔗 [View Ocean Services Project](https://oceanservices.onrender.com)
+[🌐 Live Demo](https://oceanservices.onrender.com)
+
+\</td> \<td width="50%" valign="top">
+
+### 🤖 Healthcare Chatbot Using NLP
+
+An AI-based healthcare chatbot designed to understand user queries and provide relevant responses.
+
+**Tech Stack:** Python, NLP, Machine Learning
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+### ❤️ Heart Disease Detection Using ECG Signals
+
+A deep-learning project focused on detecting heart conditions through ECG signal analysis.
+
+**Tech Stack:** Python, TensorFlow, Bi-LSTM, CNN, SQL
+
+\</td> \<td width="50%" valign="top">
+
+### 💡 More Projects Coming Soon
+
+Continuously learning and building projects in Full Stack Development, AI and IoT.
+
+\</td>
+\</tr>
+\</table>
+
 
 ---
 
