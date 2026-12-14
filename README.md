@@ -32,15 +32,45 @@
 
 ## 🛠️ Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Programming | Python, JavaScript, C |
-| Frontend | HTML5, CSS3, React (Basic) |
-| Backend | Node.js, Express.js |
-| Database | MySQL, SQL |
-| APIs | REST APIs |
-| AI & NLP | NLP Fundamentals, Intent Recognition, Prompt Engineering, Generative AI Tools |
-| Tools | Git, GitHub, VS Code |
+
+## 💻 Technical Skills
+
+### 👨‍💻 Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,js" />
+</p>
+
+### 🌐 Web Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,nodejs,express,react" />
+</p>
+
+### 🗄️ Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+</p>
+
+### 🤖 AI, Machine Learning & Data
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=tensorflow,python" />
+  <br/>
+  <img src="https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Generative_AI-FF6F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
+
+### ⚙️ Frameworks & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=fastapi,git,github,vscode,aws" />
+</p>
+
+### 🔌 IoT & Cloud
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,aws" />
+</p>
 
 ---
 
