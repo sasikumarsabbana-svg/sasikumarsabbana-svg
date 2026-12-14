@@ -25,14 +25,38 @@
 
 ---
 
-## 👨‍💻 About Me
+
+<h2 align="left">👨‍💻 About Me</h2>
+
+<table>
+<tr>
+<td width="70%">
+
+I'm Sabbana Sasi Kumar, a Python and Full Stack Developer interested in building practical software applications and AI-powered solutions.
 
 - 🎓 MCA Graduate with 8.3 CGPA.
-- 💻 Interested in Python and Full Stack Development.
+- 💻 Interested in Python, FastAPI and Full Stack Development.
 - 🌊 Full Stack Web Developer Intern at INCOIS.
-- 🤖 Exploring NLP, AI and Generative AI.
-- 🔧 Interested in building real-world software solutions.
-- 🌱 Always learning new technologies and improving my skills.
+- 🤖 Exploring AI, NLP and Generative AI.
+- 🚀 Interested in developing real-world applications.
+
+</td>
+<td width="30%" align="center">
+
+<strong>MY STRENGTHS</strong>
+
+🔹 Problem Solver
+
+🔹 Continuous Learner
+
+🔹 Tech Enthusiast
+
+🔹 Creative Thinker
+
+</td>
+</tr>
+</table>
+
 
 ---
 
