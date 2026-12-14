@@ -1,72 +1,116 @@
-<div align="center">
 
-# Hi, I'm Sabbana Sasi Kumar 👋
+<h1 align="center">Hi 👋, I'm Sabbana Sasi Kumar</h1>
 
-### MCA Graduate · Full-Stack Web Developer · Python & NLP
+<h3 align="center">
+  Python Developer | Full Stack Developer | AI & NLP Enthusiast
+</h3>
 
-<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=1200&amp;color=2F80ED&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Building+useful+web+applications;Exploring+NLP+and+AI-powered+projects;Always+learning%2C+always+building">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=1200&amp;color=2F80ED&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Building+useful+web+applications;Exploring+NLP+and+AI-powered+projects;Always+learning%2C+always+building" alt="Animated text: building web applications, exploring NLP, and always learning" />
-</a>
-
-<p>
-  <a href="https://sasi-portfolio-ehwb.onrender.com/">Portfolio</a> ·
-  <a href="mailto:sasikumarsabbana@gmail.com">Email</a> ·
-  <a href="https://github.com/sasikumarsabbana-svg">GitHub</a>
+<p align="center">
+  Building practical applications through clean code,
+  problem-solving and continuous learning.
 </p>
 
-</div>
+<p align="center">
+  <a href="https://sasi-portfolio-ehwb.onrender.com">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-00C853?style=for-the-badge"/>
+</p>
 
 ---
 
-## About me
+## 👨‍💻 About Me
 
-I'm an MCA graduate with an 8.3 CGPA and hands-on experience from a full-stack web development internship at **INCOIS**. I enjoy building web applications, working with REST APIs and databases, and exploring NLP-powered projects. I'm looking for an entry-level opportunity where I can contribute, keep learning, and grow as a developer.
+- 🎓 MCA Graduate with 8.3 CGPA.
+- 💻 Interested in Python and Full Stack Development.
+- 🌊 Full Stack Web Developer Intern at INCOIS.
+- 🤖 Exploring NLP, AI and Generative AI.
+- 🔧 Interested in building real-world software solutions.
+- 🌱 Always learning new technologies and improving my skills.
 
-## Tech I work with
+---
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,nodejs,express,mysql,html,css,git" alt="Python, JavaScript, Node.js, Express, MySQL, HTML, CSS, and Git" />
-</p>
+## 🛠️ Technical Skills
 
-- **Programming:** Python, JavaScript, C
-- **Web:** HTML5, CSS3, Node.js, Express.js, React (basic)
-- **Data & APIs:** MySQL, SQL, REST APIs
-- **AI & NLP:** NLP fundamentals, intent recognition, prompt engineering, generative AI tools
-- **Tools:** Git, GitHub, VS Code
+| Category | Technologies |
+|---|---|
+| Programming | Python, JavaScript, C |
+| Frontend | HTML5, CSS3, React (Basic) |
+| Backend | Node.js, Express.js |
+| Database | MySQL, SQL |
+| APIs | REST APIs |
+| AI & NLP | NLP Fundamentals, Intent Recognition, Prompt Engineering, Generative AI Tools |
+| Tools | Git, GitHub, VS Code |
 
-## Experience
+---
 
-**Full Stack Web Developer Intern · INCOIS (Government of India)**
+## 💼 Experience
 
-- Contributed to an Ocean Information Services System using Node.js, Express.js, JavaScript, and MySQL.
-- Worked with REST APIs and database-backed application features.
+### Full Stack Web Developer Intern
+**INCOIS – Government of India**
 
-## Featured projects
+- Contributed to an Ocean Information Services System.
+- Worked with Node.js, Express.js and JavaScript.
+- Worked on REST APIs and database-backed application features.
+- Used MySQL for organizing and retrieving application data.
 
-### Healthcare Chatbot System Using NLP
+---
 
-Built a web interface for health-related queries using Python and NLP-based intent recognition, with SQL-backed query-history storage.
+## 🚀 Featured Projects
 
-### Ocean Information Services System
+### 1. Healthcare Chatbot System Using NLP
 
-Contributed to a full-stack platform for managing oceanographic information, using REST APIs and MySQL to organize and retrieve application data.
+- Developed a web interface for health-related queries.
+- Used Python and NLP-based intent recognition.
+- Included SQL-backed query-history storage.
 
-[View the Ocean Services repository](https://github.com/sasikumarsabbana-svg/oceanservices)
+### 2. Ocean Information Services System
 
-## Education
+- Contributed to a platform for managing oceanographic information.
+- Worked with REST APIs and MySQL.
+- Focused on organizing and retrieving application data.
 
-- **Master of Computer Applications (MCA)** · Acharya Nagarjuna University · 2024–2026 · **8.3 CGPA**
-- **Bachelor of Science (B.Sc.)** · Gayathri Degree College, Parvathipuram · 2020–2023 · **8.3 CGPA**
+🔗 [View Ocean Services Project](https://oceanservices.onrender.com)
 
-## Certifications
+---
 
-- Career Growth with ChatGPT & AI Tools · AITechnifAI · 2026
+## 🎓 Education
+
+**Master of Computer Applications (MCA)**
+
+- Acharya Nagarjuna University
+- 2024–2026
+- CGPA: 8.3
+
+**Bachelor of Science (B.Sc.)**
+
+- Gayathri Degree College, Parvathipuram
+- 2020–2023
+- CGPA: 8.3
+
+---
+
+## 📜 Certifications
+
+- Career Growth with ChatGPT & AI Tools – AITechnifAI (2026)
 - DBMS & Computer Networks
 
 ---
 
-<div align="center">
+## 🤝 Let's Connect
 
-*Open to entry-level opportunities in web development, Python, and full-stack development.*
+<p align="center">
+  <a href="https://sasi-portfolio-ehwb.onrender.com">
+    <img src="https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://github.com/sasikumarsabbana-svg">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
-</div>
+---
+
+<p align="center">
+  <b>Build • Learn • Innovate 🚀</b>
+</p>
+
