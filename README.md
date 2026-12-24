@@ -1,9 +1,10 @@
 
 <p align="center">
-  <img src="./github-banner-black.png"
+  <img src="./e9b505e4-b769-4714-82f5-c5d1f311bf0a.png"
        width="100%"
-       alt="Sabbana Sasi Kumar - Developer"/>
+       alt="Sabbana Sasi Kumar - Developer Banner"/>
 </p>
+
 
 <h1 align="center">Hi 👋, I'm Sabbana Sasi Kumar</h1>
 
