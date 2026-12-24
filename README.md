@@ -1,9 +1,5 @@
 
 <p align="center">
-  <img src="github-banner-black.png" width="100%" alt="Sabbana Sasi Kumar Developer Banner"/>
-</p>
-
-<p align="center">
   <img src="./8234c2cf-5560-4441-8288-949c208ff42f.png"
        width="100%"
        alt="Sabbana Sasi Kumar Developer Banner">
