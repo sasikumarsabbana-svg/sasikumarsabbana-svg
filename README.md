@@ -156,6 +156,17 @@ A machine learning project focused on ECG signal analysis and heart disease dete
 
 Bi-LSTM · CNN · SVM · Random Forest · ACO · ECG Signal Processing
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sasikumarsabbana-svg&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sasikumarsabbana-svg&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=sasikumarsabbana-svg&theme=tokyonight&hide_border=true" />
+</p>
+
 </td>
 </tr>
 <tr>
