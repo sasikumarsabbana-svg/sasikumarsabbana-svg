@@ -1,8 +1,9 @@
 
 <p align="center">
-  <img src="github-banner-black.png" width="100%" alt="Sabbana Sasi Kumar - Developer"/>
+  <img src="./github-banner-black.png"
+       width="100%"
+       alt="Sabbana Sasi Kumar - Developer"/>
 </p>
-
 
 <h1 align="center">Hi 👋, I'm Sabbana Sasi Kumar</h1>
 
