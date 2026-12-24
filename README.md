@@ -118,46 +118,79 @@ I'm Sabbana Sasi Kumar, a Python and Full Stack Developer interested in building
 
 ## 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🌊 INCOIS Ocean Service Management System
 
-A web-based platform for managing ocean service information, documents and SOP versions.
+A web-based knowledge and SOP management platform designed to organize ocean service information, documents, and operational workflows.
 
-**Tech Stack:** Node.js, Express.js, JavaScript, MySQL
+**Tech Stack:**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Project Links:**
 
 [🌐 Live Demo](https://oceanservices.onrender.com)
 
-\</td> \<td width="50%" valign="top">
-
-### 🤖 Healthcare Chatbot Using NLP
-
-An AI-based healthcare chatbot designed to understand user queries and provide relevant responses.
-
-**Tech Stack:** Python, NLP, Machine Learning
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### ❤️ Heart Disease Detection Using ECG Signals
 
-A deep-learning project focused on detecting heart conditions through ECG signal analysis.
+A machine learning project focused on ECG signal analysis and heart disease detection using deep learning techniques.
 
-**Tech Stack:** Python, TensorFlow, Bi-LSTM, CNN, SQL
+**Tech Stack:**
 
-\</td> \<td width="50%" valign="top">
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=database&logoColor=white)
 
-### 💡 More Projects Coming Soon
+**Techniques:**
 
-Continuously learning and building projects in Full Stack Development, AI and IoT.
+Bi-LSTM · CNN · SVM · Random Forest · ACO · ECG Signal Processing
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+### 🤖 Healthcare Chatbot Using NLP
 
----
+An AI-based healthcare chatbot designed to understand user queries through NLP and identify relevant intents.
+
+**Tech Stack:**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-8A2BE2?style=flat-square)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-6A5ACD?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌱 FarmConnect Manyam
+
+An agricultural marketplace concept connecting farmers with retailers, wholesalers, supermarkets, and other buyers.
+
+**Planned Features:**
+
+- Farmer product listings
+- Buyer demand management
+- Direct farmer-to-buyer connections
+- Multi-crop marketplace
+
+**Status:** In Development
+
+</td>
+</tr>
+</table>
+
 
 ## 🎓 Education
 
